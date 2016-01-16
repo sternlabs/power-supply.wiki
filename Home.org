@@ -1,0 +1,3 @@
+* Specs
+- >= 5A
+- <= 5mV ripple
