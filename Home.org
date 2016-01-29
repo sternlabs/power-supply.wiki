@@ -1,3 +1,11 @@
 * Specs
 - >= 5A
 - <= 5mV ripple
+
+* Control
+- USB
+- Maybe Ethernet
+- Front panel user interface
+
+* Linear stage
+- FET or BJT, op amp driven
