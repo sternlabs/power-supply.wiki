@@ -1,4 +1,5 @@
 * Specs
+- 0-30V
 - >= 5A
 - <= 5mV ripple
 
