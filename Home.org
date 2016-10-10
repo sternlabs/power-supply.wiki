@@ -10,3 +10,5 @@
 
 * Linear stage
 - FET or BJT, op amp driven
+
+Research remote sensing
